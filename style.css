@@ -1,0 +1,192 @@
+
+body{
+    background: rgb(244, 247, 252) ;
+}
+
+a{
+      text-decoration:none;
+}
+
+.white-text{
+    color: aliceblue;
+}
+
+.blue-title{
+ color: rgb(10, 40, 70);
+}
+
+#header h1{
+    margin-top: 0;
+    margin-bottom:5px;
+}
+
+#header p{
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+#header{
+    background-color:rgb(24, 71, 123) ;
+    border-radius: 0.5cm;
+    text-align: center;
+    margin:30px;
+    padding:25px 20px;
+}
+
+.sections{
+    background-color:rgb(49, 93, 142);
+    display: inline-block;
+    border-radius:0.65cm;
+    text-align: center;
+    padding:0px 10px;
+    margin: 0px 5px;
+}
+
+#about-me{
+    background-color:white;
+    border-radius: 0.5cm ;
+    margin:30px;
+    padding:25px 20px; 
+   
+}
+
+#about-me h2{
+    margin-top: 0;
+    padding-bottom: 13px;
+    margin-bottom:5px;
+    border-bottom: 1px rgb(228, 240, 252) solid;
+}
+
+#aboutme-img{
+    margin-top:20px;
+    padding:15px;
+    border-radius:50%;
+    width:12%;
+    display: inline-block;
+}
+
+button{
+    background-color: rgb(9, 101, 176);
+    border-radius: 0.25cm;
+    padding: 13px;
+}
+
+span{
+    color: rgb(10, 100, 175);
+}
+
+.aboutme-text{
+    font-size:x-large;
+    display: inline-block;
+    width: 80%;
+    padding-left: 30px;
+    padding-bottom:60px;
+}
+
+#my-skills{
+     background-color:white;
+    border-radius: 0.5cm ;
+    margin:30px;
+    padding:25px 20px;
+}
+
+#my-skills h2{
+    padding-bottom: 13px;
+    margin-top: 0;
+    margin-bottom:5px;
+    border-bottom: 1px rgb(228, 240, 252) solid;
+}
+
+.skills-sections{
+    background-color: rgb(247, 250, 255);
+    width:19.5%;
+    border-radius: 0.5cm;
+    float:left;
+    padding: 20px;
+    margin:20px;
+    box-sizing: border-box;
+}
+
+.clr{
+    clear: both;
+}
+
+.skills-sections h3{
+    color: rgb(10, 90, 150);
+}
+
+#experience{
+   background-color:white;
+   border-radius: 0.5cm ;
+   margin:30px;
+   padding:25px 20px;
+}
+
+#experience h2{
+     margin-top: 0;
+    padding-bottom: 13px;
+    margin-bottom:5px;
+    border-bottom: 1px rgb(228, 240, 252) solid;
+}
+
+.jobs{
+    border-radius: 0.5cm;
+    background-color: rgb(249, 250, 252);
+    border-left: 4px rgb(13, 90, 146) solid;
+    padding:5px;
+    margin:20px;
+}
+
+
+.img-edits{
+    border:rgb(233, 237, 244) 1px solid;
+    border-radius: 0.25cm;
+    width: 8%;
+    padding: 5px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    margin-top:0;
+    display: inline-block;
+}
+
+.img-edits img{
+    width:100%;
+    border-radius: 50%;
+}
+
+.experience-text{
+    display:inline-block;
+    padding: 10px;
+    margin:10px;
+    margin-top:0;
+}
+
+.contact-me{
+    background-color:rgb(24, 71, 123) ;
+    border-radius: 0.5cm;
+    margin:30px;
+    padding:25px 20px;
+}
+
+.contact-me h2{
+    margin-top: 0;
+    padding-bottom: 13px;
+    margin-bottom:5px;
+    border-bottom: 1px rgb(228, 240, 252) solid;
+}
+
+.contacts
+{
+    background-color:rgb(49, 93, 142);
+    display: inline-block;
+    border-radius:0.25cm;
+    padding:0px 15px;
+    margin:5px;
+}
+
+.rights{
+    text-align: center;
+    background-color:rgb(6, 26, 53);
+    border-radius: 0.5cm;
+    margin:30px;
+    padding:25px 20px;
+}
